@@ -1,0 +1,30 @@
+CREATE DATABASE felipebdd;
+USE felipebdd;
+
+CREATE TABLE PRACTICAS (
+ID int,
+NAME varchar (10),
+PRUEBA int,
+AGE int,
+ESTADO varchar (15),
+PRIMARY KEY (ID)
+);
+
+CREATE TABLE TEORIA (
+ID int,
+NAME varchar (10),
+PRUEBA int,
+AGE int,
+ESTADO varchar (15),
+PRIMARY KEY (ID)
+);
+
+CREATE TABLE EXAMENES (
+IDD int,
+NAME varchar (10),
+PRUEBA int,
+FECHA DATE,
+ESTADO varchar (15),
+PRIMARY KEY (IDD),
+CONSTRAINT fk_teoria FOREIGN KEY (TEORIA_ID) REFERENCES TEORIA(ID)
+);
